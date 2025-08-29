@@ -48,6 +48,62 @@ p {
     font-size: 20px;
     color: black;
     font-family: 'Verdana', Geneva, Tahoma, sans-serif;
+    
+}
+
+/* ----------------------------
+   Section headings (Starters, Mains, Desserts)
+   ---------------------------- */
+.Starters > h1:first-of-type {
+  font-family: "Georgia", serif;
+  font-size: 1.8rem;
+  color: lightcoral;
+  margin: 10px 0;
+}
+
+.Mains > h1:first-of-type {
+  font-family: "Trebuchet MS", "Arial Narrow", sans-serif;
+  font-size: 1.8rem;
+  color: lightskyblue;
+  margin: 10px 0;
+}
+
+.Desserts > h1:first-of-type {
+  font-family: "Times New Roman", Times, serif;
+  font-size: 1.8rem;
+  color: purple;
+  margin: 10px 0;
+}
+
+/* ----------------------------
+   Dish title layout
+---------------------------- */
+.Starters h2,
+.Mains h2,
+.Desserts h2 {
+  font-size: 1.15;
+  margin: 12px 0;
+  line-height: 1.2;
+  
+}
+
+/* ----------------------------
+   Hover / interactive pseudo-classes
+    ---------------------------- */
+.Starters h2:hover,
+.Mains h2:hover,
+.Desserts h2:hover {
+  color: #c62828;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+/* When the title is hovered, style the immediately following <p> (price) */
+.Starters h2:hover + p,
+.Mains h2:hover + p,
+.Desserts h2:hover + p {
+  color: #8b1a1a;
+  
 }
 
 
