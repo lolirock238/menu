@@ -11,6 +11,9 @@ body{
     margin: 20px;
     padding: 10px;
     background-color:lightpink;
+    background-image: url(https://wp-otstatic.opentable.com/uploads/sites/468/2022/07/b2b_blogarticle_howtodesignrestaurant_square.webp);
+    background-size: cover;
+    background-repeat: no-repeat;
     font-size: medium;
     border: 10px ;
 }
@@ -38,7 +41,7 @@ div.Desserts h1 {
 /* Element selector for the p tag */
 p {
     font-size: 20px;
-    color: black;
+    color: gold;
     font-family: 'Verdana', Geneva, Tahoma, sans-serif;
     
 }
@@ -51,6 +54,7 @@ p {
   font-size: 1.15;
   margin: 16px 0;
   line-height: 1.4;
+  color:white;
   
 }
 
@@ -60,7 +64,7 @@ p {
 .Starters h2:hover,
 .Mains h2:hover,
 .Desserts h2:hover {
-  color: #c62828;
+  color: red;
   text-decoration: underline;
   cursor: pointer;
 }
@@ -68,14 +72,14 @@ p {
 .Starters h2:hover + p,
 .Mains h2:hover + p,
 .Desserts h2:hover + p {
-  color: #8b1a1a;
+  color:red;
   
 }
 
 aside img {
     width: 200px;
     margin: 10px;
-    border-radius: 6px;
+    border-radius: 6cpx;
 }
 
 
